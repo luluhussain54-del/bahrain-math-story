@@ -3,25 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>معاً ضد التنمر | مملكة البحرين</title>
+  <title>معاً ضد التنمر | الطالبة فاطمة</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Tajawal:wght@500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-cream: #f6efe2;
-      --card-bg: #fffdf8;
-      --card-warm: #fbf3e4;
-      --crimson: #b31b2c;
-      --crimson-dark: #87111e;
-      --gold: #d49b38;
-      --gold-soft: #f2dfb6;
-      --teal: #3d7a8a;
-      --teal-dark: #295966;
-      --ink: #2c221e;
-      --ink-muted: #66554d;
-      --shadow-3d: 0 10px 25px rgba(74, 48, 25, 0.12), inset 0 2px 0 rgba(255, 255, 255, 0.9);
-      --border-soft: 2px solid #e6d5b8;
+      --bg-cream: #fbf6eb;
+      --card-bg: #ffffff;
+      --crimson: #b91c1c;
+      --crimson-dark: #88131d;
+      --gold: #d9931b;
+      --gold-soft: #f7e6c4;
+      --teal: #2b7a8c;
+      --teal-light: #e8f4f6;
+      --ink: #2c1e19;
+      --ink-muted: #6e5c53;
+      --shadow-3d: 0 12px 30px rgba(74, 48, 25, 0.14), inset 0 2px 0 rgba(255, 255, 255, 0.9);
+      --border-soft: 2px solid #e8d5b5;
     }
 
     * {
@@ -32,26 +31,26 @@
 
     body {
       font-family: 'Cairo', sans-serif;
-      background: radial-gradient(circle at top, #fdf8ee 0%, var(--bg-cream) 100%);
+      background: radial-gradient(circle at top, #fdfaf2 0%, var(--bg-cream) 100%);
       color: var(--ink);
       min-height: 100vh;
-      padding: 12px 16px 24px;
+      padding: 14px 12px 24px;
     }
 
     .app-container {
-      max-width: 1320px;
+      max-width: 1240px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
       gap: 14px;
     }
 
-    /* ================= TOP HEADER ================= */
+    /* TOP HEADER BAR */
     .top-bar {
-      background: linear-gradient(180deg, #fffdf9 0%, #f8eedc 100%);
+      background: linear-gradient(180deg, #ffffff 0%, #f9f0dd 100%);
       border: var(--border-soft);
-      border-radius: 20px;
-      padding: 10px 18px;
+      border-radius: 22px;
+      padding: 12px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -63,19 +62,18 @@
     .ministry-brand {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .bahrain-flag-badge {
-      width: 48px;
-      height: 44px;
+      width: 44px;
+      height: 38px;
       background: linear-gradient(135deg, #ce1126, #960a1a);
-      border-radius: 12px;
+      border-radius: 10px;
       position: relative;
       overflow: hidden;
       border: 2px solid #d49b38;
       box-shadow: 0 4px 10px rgba(206, 17, 38, 0.25);
-      flex-shrink: 0;
     }
 
     .bahrain-flag-badge::before {
@@ -84,74 +82,56 @@
       right: 0;
       top: 0;
       bottom: 0;
-      width: 16px;
+      width: 14px;
       background: #fff;
       clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 45% 90%, 0 80%, 45% 70%, 0 60%, 45% 50%, 0 40%, 45% 30%, 0 20%, 45% 10%);
     }
 
     .ministry-text h2 {
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       font-weight: 800;
       color: var(--ink);
       line-height: 1.3;
     }
 
     .ministry-text span {
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 700;
       color: var(--crimson);
     }
 
-    /* Ribbon Title */
     .ribbon-banner {
-      background: linear-gradient(180deg, #fffaf0 0%, #f5e4c3 100%);
+      background: linear-gradient(180deg, #fffcf5 0%, #f6e6c7 100%);
       border: 2px solid var(--gold);
       border-radius: 16px;
-      padding: 8px 34px;
+      padding: 6px 32px;
       text-align: center;
       position: relative;
-      box-shadow: 0 6px 15px rgba(180, 128, 42, 0.18);
+      box-shadow: 0 5px 14px rgba(180, 128, 42, 0.16);
     }
-
-    .ribbon-banner::before,
-    .ribbon-banner::after {
-      content: "";
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 14px;
-      height: 26px;
-      background: var(--crimson);
-      border-radius: 4px;
-    }
-
-    .ribbon-banner::before { right: -9px; }
-    .ribbon-banner::after { left: -9px; }
 
     .ribbon-banner h1 {
-      font-size: 1.45rem;
+      font-size: 1.35rem;
       font-weight: 900;
       color: var(--crimson);
     }
 
     .ribbon-banner p {
-      font-size: 0.86rem;
-      font-weight: 800;
+      font-size: 0.84rem;
+      font-weight: 700;
       color: var(--ink);
     }
 
-    /* Nav Tabs */
     .top-nav-tabs {
       display: flex;
       gap: 6px;
-      flex-wrap: wrap;
     }
 
     .nav-tab {
       background: #fff;
       border: 1.5px solid #e2cfa9;
       border-radius: 12px;
-      padding: 6px 11px;
+      padding: 6px 12px;
       font-family: 'Cairo', sans-serif;
       font-size: 0.78rem;
       font-weight: 700;
@@ -162,24 +142,19 @@
       align-items: center;
       gap: 2px;
       transition: all 0.2s;
-      box-shadow: 0 3px 6px rgba(0,0,0,0.04);
     }
 
     .nav-tab:hover, .nav-tab.active {
       background: linear-gradient(180deg, #fff5e0 0%, #f7e1b5 100%);
       border-color: var(--gold);
-      transform: translateY(-2px);
       color: var(--crimson-dark);
+      transform: translateY(-2px);
     }
 
-    .nav-tab span.icon {
-      font-size: 1.1rem;
-    }
-
-    /* ================= MAIN WORKSPACE GRID ================= */
+    /* MAIN WORKSPACE */
     .workspace-grid {
       display: grid;
-      grid-template-columns: 295px 1fr;
+      grid-template-columns: 310px 1fr;
       gap: 16px;
       align-items: stretch;
     }
@@ -190,29 +165,27 @@
       }
     }
 
-    /* ================= LEFT SIDEBAR (FATIMA 3D CHARACTER + AUDIO) ================= */
+    /* LEFT SIDEBAR - 3D PIXAR FATIMA */
     .fatima-sidebar {
-      background: linear-gradient(180deg, #fffdf8 0%, #f7ebd4 100%);
+      background: linear-gradient(180deg, #ffffff 0%, #f9f1e0 100%);
       border: var(--border-soft);
-      border-radius: 24px;
+      border-radius: 26px;
       padding: 16px;
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: space-between;
       gap: 12px;
       box-shadow: var(--shadow-3d);
-      position: relative;
     }
 
     .fatima-name-pill {
-      background: linear-gradient(180deg, #f3d69c 0%, #e1b86b 100%);
+      background: linear-gradient(180deg, #f4d394 0%, #e1b764 100%);
       border: 2px solid #fff;
-      padding: 6px 24px;
+      padding: 5px 22px;
       border-radius: 50px;
       font-size: 1.05rem;
       font-weight: 900;
-      color: #4a2e08;
+      color: #4a2d04;
       box-shadow: 0 4px 10px rgba(173, 123, 35, 0.25);
     }
 
@@ -220,14 +193,14 @@
       background: #fff;
       border: 2px solid #e6d3b1;
       border-radius: 18px;
-      padding: 12px 14px;
-      font-size: 0.92rem;
+      padding: 11px 13px;
+      font-size: 0.9rem;
       font-weight: 700;
-      line-height: 1.65;
+      line-height: 1.6;
       color: var(--ink);
       text-align: center;
       position: relative;
-      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.04);
     }
 
     .speech-bubble::after {
@@ -241,14 +214,14 @@
       border-color: #fff transparent transparent;
     }
 
-    /* 3D Pixar Character Stage */
-    .pixar-avatar-box {
-      width: 230px;
+    /* Exact 3D Pixar Fatima Image Container */
+    .pixar-avatar-container {
+      width: 235px;
       height: 235px;
       border-radius: 24px;
-      background: radial-gradient(circle at 50% 35%, #fff9ed 0%, #ebd6b3 100%);
-      border: 3px solid #fff;
-      box-shadow: 0 12px 24px rgba(82, 53, 24, 0.16), inset 0 -10px 20px rgba(186, 146, 86, 0.25);
+      background: radial-gradient(circle at 50% 35%, #ffffff 0%, #f6ebd3 100%);
+      border: 3.5px solid #fff;
+      box-shadow: 0 12px 24px rgba(82, 53, 24, 0.16);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -256,16 +229,23 @@
       position: relative;
     }
 
-    .pixar-avatar-box.talking svg {
-      animation: bounceTalk 0.65s infinite alternate ease-in-out;
+    .pixar-avatar-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
     }
 
-    @keyframes bounceTalk {
+    .talking .pixar-avatar-img {
+      animation: gentleBounce 0.7s infinite alternate ease-in-out;
+    }
+
+    @keyframes gentleBounce {
       0% { transform: translateY(0) scale(1); }
       100% { transform: translateY(-4px) scale(1.02); }
     }
 
-    /* Audio Player Card */
+    /* AUDIO PANEL */
     .audio-panel {
       width: 100%;
       background: #fff;
@@ -275,14 +255,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 10px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
-    }
-
-    .audio-panel-title {
-      font-size: 0.92rem;
-      font-weight: 800;
-      color: var(--ink);
+      gap: 8px;
     }
 
     .audio-controls-row {
@@ -294,23 +267,22 @@
     }
 
     .play-circle-btn {
-      width: 44px;
-      height: 44px;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
       border: 3px solid #f7d5d9;
       background: linear-gradient(145deg, #d62839, #9e1120);
       color: #fff;
-      font-size: 1.1rem;
+      font-size: 1.2rem;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
       box-shadow: 0 5px 12px rgba(179, 27, 44, 0.35);
       transition: transform 0.2s;
-      flex-shrink: 0;
     }
 
-    .play-circle-btn:hover { transform: scale(1.07); }
+    .play-circle-btn:hover { transform: scale(1.08); }
 
     .waveform {
       display: flex;
@@ -336,16 +308,15 @@
 
     @keyframes waveAnim {
       0% { height: 6px; }
-      100% { height: 26px; }
+      100% { height: 24px; }
     }
 
     .restart-btn {
       background: #fdf6e9;
       border: 1.5px solid #d49b38;
       color: #7c5312;
-      padding: 4px 10px;
+      padding: 4px 9px;
       border-radius: 10px;
-      font-family: 'Cairo', sans-serif;
       font-size: 0.78rem;
       font-weight: 800;
       cursor: pointer;
@@ -364,8 +335,7 @@
       border-radius: 10px;
       border: 1.5px solid #e0cfa8;
       background: #faf4e8;
-      font-family: 'Cairo', sans-serif;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       color: var(--ink-muted);
       cursor: pointer;
@@ -378,11 +348,11 @@
       font-weight: 800;
     }
 
-    /* ================= RIGHT STAGE AREA ================= */
+    /* RIGHT STAGE AREA */
     .main-stage-card {
       background: var(--card-bg);
       border: var(--border-soft);
-      border-radius: 24px;
+      border-radius: 26px;
       padding: 18px 20px;
       box-shadow: var(--shadow-3d);
       display: flex;
@@ -398,22 +368,23 @@
       border: 3px solid #f2d399;
       padding: 7px 28px;
       border-radius: 50px;
-      font-size: 1.08rem;
+      font-size: 1.05rem;
       font-weight: 800;
-      box-shadow: 0 6px 14px rgba(153, 19, 34, 0.25);
+      box-shadow: 0 6px 14px rgba(153, 19, 34, 0.2);
       text-align: center;
     }
 
     .scene-subtitle {
       text-align: center;
-      font-size: 1.05rem;
+      font-size: 1rem;
       font-weight: 800;
       color: var(--ink);
     }
 
+    /* Content Layout */
     .scene-content-grid {
       display: grid;
-      grid-template-columns: 1.15fr 1.2fr 0.75fr;
+      grid-template-columns: 1.1fr 1.15fr 0.75fr;
       gap: 14px;
       align-items: stretch;
     }
@@ -421,7 +392,7 @@
     .scene-two-col {
       display: grid;
       grid-template-columns: 1.1fr 1fr;
-      gap: 18px;
+      gap: 16px;
       align-items: center;
     }
 
@@ -432,20 +403,25 @@
     }
 
     .pixar-scene-frame {
-      background: linear-gradient(180deg, #dff1fb 0%, #f8ebd2 100%);
       border: 3px solid #d49b38;
       border-radius: 20px;
-      padding: 10px;
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08), inset 0 2px 8px rgba(255,255,255,0.8);
+      padding: 6px;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      min-height: 245px;
-      position: relative;
-      overflow: hidden;
+      background: #fbf6eb;
     }
 
+    .pixar-scene-img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      object-fit: cover;
+    }
+
+    /* Math Table */
     .math-card-box {
       background: #fffcf5;
       border: 2px solid #e2cfa9;
@@ -461,8 +437,8 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 8px;
-      font-size: 0.85rem;
+      gap: 6px;
+      font-size: 0.82rem;
       font-weight: 800;
       background: #f9eed8;
       padding: 6px 10px;
@@ -481,7 +457,7 @@
     .pv-table th {
       background: var(--teal);
       color: #fff;
-      padding: 6px;
+      padding: 5px;
       border-radius: 8px;
       font-weight: 800;
     }
@@ -493,7 +469,7 @@
     .pv-table td {
       background: #fff;
       border: 1.5px solid #e6d5b8;
-      padding: 6px;
+      padding: 5px;
       border-radius: 8px;
       font-weight: 800;
     }
@@ -532,7 +508,7 @@
 
     .math-summary-footer {
       text-align: center;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 900;
       color: var(--crimson-dark);
       background: #f9eed8;
@@ -540,6 +516,7 @@
       border-radius: 10px;
     }
 
+    /* Bar Chart */
     .chart-box {
       background: #fffcf5;
       border: 2px solid #e2cfa9;
@@ -552,7 +529,7 @@
     }
 
     .chart-title {
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 800;
       text-align: center;
       color: var(--ink);
@@ -577,13 +554,13 @@
     }
 
     .bar-val {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 900;
       color: var(--ink);
     }
 
     .bar-fill {
-      width: 28px;
+      width: 26px;
       border-radius: 8px 8px 0 0;
       box-shadow: inset 0 2px 4px rgba(255,255,255,0.4);
       transition: height 0.6s ease;
@@ -593,32 +570,33 @@
       display: flex;
       justify-content: center;
       gap: 12px;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 800;
       color: var(--ink-muted);
       margin-top: 6px;
     }
 
+    /* Story Box */
     .story-box-3d {
       background: #fffcf5;
       border: 2px solid #e2cfa9;
       border-radius: 20px;
-      padding: 20px;
+      padding: 18px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
       box-shadow: inset 0 2px 6px rgba(255,255,255,0.9);
     }
 
     .story-box-3d h3 {
-      font-size: 1.35rem;
+      font-size: 1.25rem;
       font-weight: 900;
       color: var(--crimson);
     }
 
     .story-box-3d p {
-      font-size: 1.08rem;
-      line-height: 1.85;
+      font-size: 1.05rem;
+      line-height: 1.8;
       font-weight: 600;
       color: var(--ink);
     }
@@ -626,13 +604,14 @@
     .kindness-tip {
       background: linear-gradient(90deg, #fff5dc, #f9e6be);
       border-right: 5px solid var(--crimson);
-      padding: 10px 14px;
+      padding: 8px 12px;
       border-radius: 12px;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       font-weight: 800;
       color: #5e3b09;
     }
 
+    /* Certificate */
     .cert-3d-card {
       background: linear-gradient(135deg, #fffdf8 0%, #f9ebd0 100%);
       border: 4px double var(--gold);
@@ -661,7 +640,7 @@
       width: 250px;
     }
 
-    /* ================= VIDEO STUDIO STRIP ================= */
+    /* VIDEO SECTION */
     .video-studio-section {
       background: #fbf3e4;
       border: 2px solid #e4d1ae;
@@ -671,10 +650,10 @@
 
     .studio-title {
       text-align: center;
-      font-size: 0.98rem;
+      font-size: 0.95rem;
       font-weight: 900;
       color: var(--ink);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .video-cards-row {
@@ -699,7 +678,6 @@
       gap: 10px;
       cursor: pointer;
       transition: transform 0.2s, border-color 0.2s;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.04);
     }
 
     .video-thumb-card:hover {
@@ -708,21 +686,20 @@
     }
 
     .thumb-preview {
-      width: 92px;
-      height: 62px;
+      width: 90px;
+      height: 60px;
       border-radius: 12px;
       background: linear-gradient(135deg, #fcebd2, #e5c690);
       display: flex;
       align-items: center;
       justify-content: center;
-      position: relative;
       flex-shrink: 0;
       border: 1.5px solid #d49b38;
     }
 
     .thumb-play-badge {
-      width: 28px;
-      height: 28px;
+      width: 26px;
+      height: 26px;
       border-radius: 50%;
       background: rgba(179, 27, 44, 0.9);
       color: #fff;
@@ -730,29 +707,27 @@
       align-items: center;
       justify-content: center;
       font-size: 0.75rem;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
     }
 
     .thumb-info h4 {
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       font-weight: 900;
       color: var(--crimson-dark);
     }
 
     .thumb-info p {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       color: var(--ink-muted);
     }
 
-    /* ================= BOTTOM CONTROLS BAR ================= */
+    /* BOTTOM CONTROLS */
     .bottom-controls {
       display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 12px;
-      padding-top: 4px;
     }
 
     .scene-nav-group {
@@ -763,13 +738,13 @@
     }
 
     .pill-nav-btn {
-      background: linear-gradient(180deg, #4b8a9b 0%, var(--teal-dark) 100%);
+      background: linear-gradient(180deg, #4b8a9b 0%, var(--teal-dark, #295966) 100%);
       color: #fff;
       border: 2px solid #bce0ea;
-      padding: 8px 20px;
+      padding: 8px 18px;
       border-radius: 50px;
       font-family: 'Cairo', sans-serif;
-      font-size: 0.92rem;
+      font-size: 0.88rem;
       font-weight: 800;
       cursor: pointer;
       box-shadow: 0 5px 12px rgba(41, 89, 102, 0.28);
@@ -781,7 +756,7 @@
 
     .scene-counter-dots {
       text-align: center;
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       font-weight: 800;
     }
 
@@ -809,10 +784,10 @@
       background: linear-gradient(180deg, #c92638 0%, #961120 100%);
       color: #fff;
       border: 2px solid #f5d69c;
-      padding: 9px 20px;
+      padding: 9px 18px;
       border-radius: 50px;
       font-family: 'Cairo', sans-serif;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 800;
       cursor: pointer;
       box-shadow: 0 5px 14px rgba(150, 17, 32, 0.3);
@@ -847,19 +822,12 @@
       flex-direction: column;
       gap: 12px;
     }
-
-    @media print {
-      body { background: #fff; }
-      .top-bar, .fatima-sidebar, .video-studio-section, .bottom-controls, .print-hide { display: none !important; }
-      .workspace-grid { display: block; }
-      .main-stage-card { border: none; box-shadow: none; }
-    }
   </style>
 </head>
 <body>
 
   <div class="app-container">
-    <!-- TOP HEADER BAR -->
+    <!-- TOP HEADER -->
     <header class="top-bar">
       <div class="ministry-brand">
         <div class="bahrain-flag-badge" title="مملكة البحرين"></div>
@@ -885,95 +853,24 @@
 
     <!-- MAIN WORKSPACE -->
     <div class="workspace-grid">
-      <!-- LEFT SIDEBAR: 3D PIXAR FATIMA + AUDIO -->
-      <aside class="fatima-sidebar">
+      <!-- LEFT SIDEBAR: 3D PIXAR FATIMA + NATURAL AUDIO -->
+      <aside class="fatima-sidebar" id="fatimaSidebar">
         <div class="fatima-name-pill">✨ الطالبة فاطمة</div>
 
         <div class="speech-bubble" id="fatimaBubble">
           أهلاً بكنَّ صديقاتي طالبات الصف الرابع! أنا فاطمة، سأروي لكنَّ اليوم قصة حملة معاً ضد التنمر ونشر اللطف في مدرستنا، وكيف حسبنا مجموع بطاقات التوعية بالجمع!
         </div>
 
-        <div class="pixar-avatar-box" id="avatarBox">
-          <svg viewBox="0 0 240 240" width="225" height="225" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <radialGradient id="skin3D" cx="42%" cy="35%" r="60%">
-                <stop offset="0%" stop-color="#ffe7d1"/>
-                <stop offset="65%" stop-color="#f7caa6"/>
-                <stop offset="100%" stop-color="#dfa379"/>
-              </radialGradient>
-              <radialGradient id="hijab3D" cx="40%" cy="25%" r="70%">
-                <stop offset="0%" stop-color="#ffffff"/>
-                <stop offset="70%" stop-color="#f2ede4"/>
-                <stop offset="100%" stop-color="#d5cbbd"/>
-              </radialGradient>
-              <linearGradient id="plaidBase3D" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#b52438"/>
-                <stop offset="50%" stop-color="#8f1526"/>
-                <stop offset="100%" stop-color="#660c18"/>
-              </linearGradient>
-              <pattern id="pixarPlaid" width="18" height="18" patternUnits="userSpaceOnUse">
-                <rect width="18" height="18" fill="url(#plaidBase3D)"/>
-                <rect x="0" y="0" width="9" height="18" fill="rgba(255,255,255,0.16)"/>
-                <rect x="0" y="0" width="18" height="9" fill="rgba(20,30,55,0.24)"/>
-                <line x1="4" y1="0" x2="4" y2="18" stroke="#f7dca4" stroke-width="0.9"/>
-                <line x1="0" y1="4" x2="18" y2="4" stroke="#f7dca4" stroke-width="0.9"/>
-              </pattern>
-              <filter id="drop3D" x="-15%" y="-15%" width="130%" height="130%">
-                <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#4a2c16" flood-opacity="0.22"/>
-              </filter>
-            </defs>
-
-            <circle cx="42" cy="52" r="5" fill="#f2c46d" opacity="0.7"/>
-            <circle cx="198" cy="64" r="6" fill="#d63649" opacity="0.5"/>
-            <circle cx="190" cy="40" r="3.5" fill="#4b8a9b" opacity="0.6"/>
-
-            <g filter="url(#drop3D)">
-              <path d="M 164 155 Q 192 135 198 106" stroke="url(#hijab3D)" stroke-width="20" stroke-linecap="round" fill="none"/>
-              <circle cx="200" cy="100" r="11" fill="url(#skin3D)"/>
-              <ellipse cx="193" cy="94" rx="4" ry="7" transform="rotate(-25 193 94)" fill="url(#skin3D)"/>
-
-              <path d="M 64 98 C 60 36, 172 36, 168 98 C 172 140, 160 172, 144 185 L 88 185 C 72 172, 60 140, 64 98 Z" fill="url(#hijab3D)"/>
-              <path d="M 68 150 L 164 150 L 178 232 L 54 232 Z" fill="url(#pixarPlaid)"/>
-              <rect x="86" y="150" width="12" height="45" rx="4" fill="#78101e" opacity="0.45"/>
-              <rect x="134" y="150" width="12" height="45" rx="4" fill="#78101e" opacity="0.45"/>
-              <circle cx="92" cy="176" r="3.5" fill="#f7dca4"/>
-              <circle cx="140" cy="176" r="3.5" fill="#f7dca4"/>
-
-              <polygon points="94,146 116,164 104,174 86,154" fill="#ffffff"/>
-              <polygon points="138,146 116,164 128,174 146,154" fill="#ffffff"/>
-
-              <ellipse cx="116" cy="96" rx="36" ry="39" fill="url(#skin3D)"/>
-              <path d="M 78 90 Q 116 58 154 90" fill="none" stroke="#e3d9ca" stroke-width="6" stroke-linecap="round"/>
-
-              <ellipse cx="101" cy="94" rx="7.5" ry="9" fill="#ffffff"/>
-              <ellipse cx="131" cy="94" rx="7.5" ry="9" fill="#ffffff"/>
-              <circle cx="102" cy="95" r="5.2" fill="#3b2316"/>
-              <circle cx="130" cy="95" r="5.2" fill="#3b2316"/>
-              <circle cx="100" cy="92" r="2.2" fill="#ffffff"/>
-              <circle cx="128" cy="92" r="2.2" fill="#ffffff"/>
-
-              <path d="M 92 81 Q 101 77 109 82" stroke="#4a2e1b" stroke-width="2.8" stroke-linecap="round" fill="none"/>
-              <path d="M 123 82 Q 131 77 140 81" stroke="#4a2e1b" stroke-width="2.8" stroke-linecap="round" fill="none"/>
-
-              <ellipse cx="116" cy="103" rx="3.2" ry="2.2" fill="#e5a680"/>
-              <ellipse cx="91" cy="106" rx="6.5" ry="3.8" fill="#f28b8b" opacity="0.45"/>
-              <ellipse cx="141" cy="106" rx="6.5" ry="3.8" fill="#f28b8b" opacity="0.45"/>
-
-              <path d="M 105 113 Q 116 124 127 113" stroke="#9e2a38" stroke-width="3.2" stroke-linecap="round" fill="none"/>
-
-              <path d="M 74 96 C 72 52, 160 52, 158 96" stroke="#425866" stroke-width="4" fill="none"/>
-              <rect x="67" y="86" width="10" height="22" rx="5" fill="#2c3e4a"/>
-              <path d="M 72 106 Q 82 120 100 119" stroke="#2c3e4a" stroke-width="2.5" fill="none"/>
-              <circle cx="101" cy="119" r="3" fill="#c92638"/>
-            </g>
-          </svg>
+        <div class="pixar-avatar-container" id="avatarBox">
+          <!-- Real 3D Pixar Fatima Character Embed -->
+          <img class="pixar-avatar-img" src="data:image/png;base64,${b64_fatima}" alt="الطالبة فاطمة - 3D Pixar" />
         </div>
 
-        <!-- AUDIO PLAYER CONTROLS -->
+        <!-- AUDIO PANEL -->
         <div class="audio-panel">
-          <div class="audio-panel-title">🔊 استمعي لصوت فاطمة</div>
+          <div style="font-size: 0.88rem; font-weight: 800; color: var(--ink);">🔊 استمعي لصوت فاطمة</div>
           <div class="audio-controls-row">
-            <button class="play-circle-btn" id="playAudioBtn" onclick="toggleAudio()" title="تشغيل / إيقاف">▶</button>
+            <button class="play-circle-btn" id="playAudioBtn" onclick="toggleAudio()">▶</button>
             <div class="waveform" id="waveform">
               <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
               <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
@@ -983,18 +880,18 @@
             <button class="restart-btn" onclick="restartAudio()">🔄 إعادة</button>
           </div>
           <div class="speed-pills">
-            <button class="speed-btn" onclick="setSpeed(0.75, this)">بطيء</button>
-            <button class="speed-btn active" onclick="setSpeed(0.95, this)">عادي</button>
-            <button class="speed-btn" onclick="setSpeed(1.2, this)">سريع</button>
+            <button class="speed-btn" onclick="setSpeed(0.72, this)">بطيء</button>
+            <button class="speed-btn active" onclick="setSpeed(0.85, this)">عادي</button>
+            <button class="speed-btn" onclick="setSpeed(1.1, this)">سريع</button>
           </div>
         </div>
       </aside>
 
-      <!-- RIGHT STAGE: SCENE CONTENT + VIDEO STUDIO + NAVIGATION -->
+      <!-- RIGHT STAGE: SCENES -->
       <main class="main-stage-card">
         <div id="sceneContainer"></div>
 
-        <!-- INTERACTIVE ANIMATED VIDEO STUDIO -->
+        <!-- VIDEO STUDIO STRIP -->
         <section class="video-studio-section">
           <div class="studio-title">🎬 استوديو الفيديوهات التعليمية المتحركة</div>
           <div class="video-cards-row">
@@ -1030,7 +927,7 @@
           </div>
         </section>
 
-        <!-- BOTTOM NAVIGATION & PADLET BUTTON -->
+        <!-- BOTTOM CONTROLS -->
         <div class="bottom-controls">
           <div class="scene-nav-group">
             <button class="pill-nav-btn" id="prevSceneBtn" onclick="changeScene(-1)">→ المشهد السابق</button>
@@ -1049,12 +946,14 @@
     </div>
   </div>
 
-  <!-- ANIMATED VIDEO MODAL -->
+  <!-- VIDEO MODAL -->
   <div class="video-modal" id="videoModal" onclick="closeVideoModal(event)">
     <div class="modal-box" onclick="event.stopPropagation()">
-      <h3 id="modalTitle" style="color:var(--crimson); font-size:1.25rem;">فيديو ١: حملة بطاقات الصداقة</h3>
-      <div class="pixar-scene-frame" id="modalStage" style="min-height:220px;"></div>
-      <p id="modalDesc" style="font-size:1rem; font-weight:700; line-height:1.7;"></p>
+      <h3 id="modalTitle" style="color:var(--crimson); font-size:1.2rem;">فيديو ١: حملة بطاقات الصداقة</h3>
+      <div class="pixar-scene-frame">
+        <img class="pixar-scene-img" src="data:image/png;base64,${b64_scene}" alt="مشهد الطالبات" />
+      </div>
+      <p id="modalDesc" style="font-size:0.95rem; font-weight:700; line-height:1.7;"></p>
       <div style="display:flex; justify-content:center; gap:10px;">
         <button class="pill-nav-btn" onclick="speakModalText()">🔊 استمع للشرح</button>
         <button class="padlet-copy-btn" onclick="forceCloseModal()">إغلاق</button>
@@ -1063,104 +962,65 @@
   </div>
 
   <script>
-    let currentScene = 2;
-    let speechRate = 0.95;
+    let currentScene = 2; // Starts on Scene 3 (The Math Solution)
+    let speechRate = 0.85; // Warm, child-like storytelling pace
     let isPlaying = false;
     let studentName = "بطلة الصف الرابع الابتدائي";
 
-    function getSchoolyard3DSVG(variant = "campaign") {
-      return `
-        <svg viewBox="0 0 380 230" width="100%" height="225" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="sky3D" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#bfe6ff"/>
-              <stop offset="100%" stop-color="#f4f9fc"/>
-            </linearGradient>
-            <linearGradient id="schoolWall" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#fff4de"/>
-              <stop offset="100%" stop-color="#e8d0a9"/>
-            </linearGradient>
-          </defs>
+    // Play friendly 3D chime / melody via Web Audio API
+    function playChime(type = "normal") {
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const now = ctx.currentTime;
+        const gain = ctx.createGain();
+        gain.connect(ctx.destination);
 
-          <rect width="380" height="175" fill="url(#sky3D)"/>
-          <ellipse cx="65" cy="36" rx="28" ry="12" fill="#fff" opacity="0.85"/>
-          <ellipse cx="85" cy="32" rx="22" ry="11" fill="#fff" opacity="0.9"/>
-          <ellipse cx="315" cy="40" rx="30" ry="12" fill="#fff" opacity="0.85"/>
-
-          <rect x="40" y="55" width="300" height="115" rx="12" fill="url(#schoolWall)" stroke="#d4b483" stroke-width="2"/>
-          <rect x="32" y="48" width="316" height="14" rx="6" fill="#b31b2c"/>
-          <rect x="65" y="75" width="36" height="42" rx="6" fill="#8ecae6" stroke="#fff" stroke-width="2"/>
-          <rect x="115" y="75" width="36" height="42" rx="6" fill="#8ecae6" stroke="#fff" stroke-width="2"/>
-          <rect x="228" y="75" width="36" height="42" rx="6" fill="#8ecae6" stroke="#fff" stroke-width="2"/>
-          <rect x="278" y="75" width="36" height="42" rx="6" fill="#8ecae6" stroke="#fff" stroke-width="2"/>
-          <rect x="166" y="88" width="48" height="82" rx="8" fill="#8f5d38"/>
-          <line x1="190" y1="16" x2="190" y2="55" stroke="#7a6855" stroke-width="3"/>
-          <rect x="190" y="18" width="34" height="20" rx="3" fill="#ce1126"/>
-          <rect x="190" y="18" width="10" height="20" fill="#fff"/>
-
-          <rect x="0" y="165" width="380" height="65" fill="#e8d8be"/>
-
-          <g transform="translate(55, 92)">
-            <path d="M 14 34 C 12 10, 56 10, 54 34 L 50 68 L 18 68 Z" fill="#fff"/>
-            <ellipse cx="34" cy="34" rx="14" ry="15" fill="#f7caa6"/>
-            <circle cx="29" cy="33" r="2.2" fill="#2c221e"/>
-            <circle cx="39" cy="33" r="2.2" fill="#2c221e"/>
-            <path d="M 30 40 Q 34 44 38 40" stroke="#9e2a38" stroke-width="2" fill="none"/>
-            <path d="M 16 56 L 52 56 L 58 98 L 10 98 Z" fill="#9c1c2e"/>
-            <rect x="2" y="64" width="46" height="22" rx="5" fill="#fff" stroke="#ce1126" stroke-width="2"/>
-            <text x="25" y="79" text-anchor="middle" font-family="Cairo" font-size="9" font-weight="900" fill="#ce1126">لا للتنمر</text>
-          </g>
-
-          <g transform="translate(150, 84)">
-            <path d="M 16 36 C 14 8, 64 8, 62 36 L 58 74 L 20 74 Z" fill="#fff"/>
-            <ellipse cx="39" cy="36" rx="16" ry="17" fill="#ffe0c4"/>
-            <circle cx="33" cy="35" r="2.5" fill="#2c221e"/>
-            <circle cx="45" cy="35" r="2.5" fill="#2c221e"/>
-            <path d="M 34 43 Q 39 48 44 43" stroke="#9e2a38" stroke-width="2.2" fill="none"/>
-            <path d="M 18 60 L 60 60 L 67 108 L 11 108 Z" fill="#8f1526"/>
-            <rect x="14" y="68" width="50" height="24" rx="6" fill="#fff5d6" stroke="#d49b38" stroke-width="2"/>
-            <text x="39" y="84" text-anchor="middle" font-family="Cairo" font-size="9.5" font-weight="900" fill="#5e3b09">صديقتي ♥</text>
-          </g>
-
-          <g transform="translate(250, 92)">
-            <path d="M 14 34 C 12 10, 56 10, 54 34 L 50 68 L 18 68 Z" fill="#fff"/>
-            <ellipse cx="34" cy="34" rx="14" ry="15" fill="#f5c39c"/>
-            <circle cx="29" cy="33" r="2.2" fill="#2c221e"/>
-            <circle cx="39" cy="33" r="2.2" fill="#2c221e"/>
-            <path d="M 30 40 Q 34 44 38 40" stroke="#9e2a38" stroke-width="2" fill="none"/>
-            <path d="M 16 56 L 52 56 L 58 98 L 10 98 Z" fill="#9c1c2e"/>
-            <rect x="12" y="64" width="46" height="22" rx="5" fill="#e3f6f5" stroke="#3d7a8a" stroke-width="2"/>
-            <text x="35" y="79" text-anchor="middle" font-family="Cairo" font-size="9" font-weight="900" fill="#295966">معاً بلطف</text>
-          </g>
-
-          ${variant === "math" ? `
-            <rect x="122" y="14" width="136" height="30" rx="15" fill="#fffdf8" stroke="#d49b38" stroke-width="2"/>
-            <text x="190" y="34" text-anchor="middle" font-family="Cairo" font-size="13" font-weight="900" fill="#b31b2c">١٢٥ + ١٤٨ = ٢٧٣</text>
-          ` : ``}
-        </svg>
-      `;
+        if (type === "success") {
+          const notes = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6
+          notes.forEach((freq, idx) => {
+            const osc = ctx.createOscillator();
+            osc.frequency.setValueAtTime(freq, now + idx * 0.1);
+            gain.gain.setValueAtTime(0.12, now + idx * 0.1);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.1 + 0.4);
+            osc.connect(gain);
+            osc.start(now + idx * 0.1);
+            osc.stop(now + idx * 0.1 + 0.4);
+          });
+        } else {
+          const notes = [523.25, 659.25, 783.99]; // C5, E5, G5
+          notes.forEach((freq, idx) => {
+            const osc = ctx.createOscillator();
+            osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+            gain.gain.setValueAtTime(0.08, now + idx * 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.35);
+            osc.connect(gain);
+            osc.start(now + idx * 0.08);
+            osc.stop(now + idx * 0.08 + 0.35);
+          });
+        }
+      } catch (e) {}
     }
 
     const scenes = [
       {
         pill: "🏠 المشهد ١: انطلاق حملة معاً ضد التنمر في مدرستنا",
         subtitle: "مبادرة طالبات الصف الرابع الابتدائي لنشر اللطف والاحترام",
-        bubble: "أهلاً بكنَّ صديقاتي طالبات الصف الرابع! أنا فاطمة، سأروي لكنَّ اليوم قصة حملة معاً ضد التنمر ونشر اللطف في مدرستنا، وكيف حسبنا مجموع بطاقات التوعية بالجمع!",
-        audioText: "أهلاً بكن صديقاتي طالبات الصف الرابع. أنا فاطمة، سأروي لكن اليوم قصة حملة معاً ضد التنمر ونشر اللطف في مدرستنا، وكيف حسبنا مجموع بطاقات التوعية بالجمع.",
+        bubble: "أهلاً بكنَّ يا صديقاتي العزيزات طالبات الصف الرابع! 👋 أنا فاطمة. تعالي معي لأروي لكِ قصة حملتنا الجميلة «معاً ضد التنمر» في مدرستنا، وكيف تعاونَّا في جمع بطاقات اللطف بالرياضيات!",
+        audioText: "أهلاً بكنَّ يا صديقاتي العزيزات طالبات الصف الرابع! أنا صديقتكم فاطمة. تعالي معي لأروي لكِ قصة حملتنا الجميلة «معاً ضد التنمر» في مدرستنا، وكيف تعاونَّا بحماسٍ في جمع بطاقات اللطف والتوعية بالرياضيات!",
         render: () => `
           <div class="scene-header-pill">🏠 المشهد ١: انطلاق حملة معاً ضد التنمر في مدرستنا</div>
           <div class="scene-subtitle">مبادرة طالبات الصف الرابع الابتدائي لنشر اللطف والاحترام</div>
           <div class="scene-two-col">
             <div class="pixar-scene-frame">
-              ${getSchoolyard3DSVG("campaign")}
+              <img class="pixar-scene-img" src="data:image/png;base64,${b64_scene}" alt="انطلاق الحملة" />
             </div>
             <div class="story-box-3d">
               <h3>مدرستنا واحة أمان ومحبة</h3>
               <p>
-                في صباحٍ جميل بمدرستنا في مملكة البحرين، اجتمعت فاطمة مع زميلاتها في الصف الرابع الابتدائي لإطلاق حملة <strong>«معاً ضد التنمر»</strong>. حملت الطالبات لافتات ملونة تشجع على الكلمة الطيبة، وتؤكد أن الصداقة والاحترام يجعلان المدرسة مكاناً سعيداً للجميع.
+                في صباحٍ بحريني جميل بمدرستنا، اجتمعتُ مع صديقاتي في الصف الرابع الابتدائي لنطلق حملة <strong>«معاً ضد التنمر»</strong>. رفعنا بطاقات ملونة تشجع على الكلمة الطيبة والتعاون، لنؤكد أن اللطف والاحترام يجعلان مدرستنا مكاناً سعيداً وآمناً للجميع!
               </p>
               <div class="kindness-tip">
-                💡 رسالة الحملة: الكلمة الطيبة تبني القلوب وتنشر السعادة في كل صف!
+                💡 فكرة ملهمة: الكلمة الطيبة تبني القلوب وتنشر السعادة والابتسامة في كل مكان!
               </div>
             </div>
           </div>
@@ -1169,14 +1029,14 @@
       {
         pill: "📖 المشهد ٢: تجهيز بطاقات التوعية والصداقة",
         subtitle: "تعاون طالبات الصف في كتابة رسائل التشجيع يومي الأحد والاثنين",
-        bubble: "في يوم الأحد جهزنا ١٢٥ بطاقة توعية جميلة، وفي يوم الاثنين أضفنا ١٤٨ بطاقة جديدة! هيا نكتشف معاً كيف نجمع العددين.",
-        audioText: "في يوم الأحد جهزنا مئة وخمساً وعشرين بطاقة توعية جميلة، وفي يوم الاثنين أضفنا مئة وثمانياً وأربعين بطاقة جديدة. هيا نكتشف معاً كيف نجمع العددين.",
+        bubble: "في يوم الأحد جهزنا ١٢٥ بطاقة توعية جميلة، وفي يوم الاثنين أضفنا ١٤٨ بطاقة جديدة! فكم يبلغ مجموعها يا ترى؟ هيا نجمعها معاً!",
+        audioText: "في يوم الأحد، جهزنا مئة وخمساً وعشرين بطاقة توعية جميلة. وفي يوم الاثنين، أضفنا مئة وثمانياً وأربعين بطاقة جديدة! فكم يبلغ مجموعها يا ترى؟ هيا نجمعها معاً بكل سهولة!",
         render: () => `
           <div class="scene-header-pill">📖 المشهد ٢: تجهيز بطاقات التوعية والصداقة</div>
           <div class="scene-subtitle">تعاون طالبات الصف في كتابة رسائل التشجيع يومي الأحد والاثنين</div>
           <div class="scene-two-col">
             <div class="pixar-scene-frame">
-              ${getSchoolyard3DSVG("campaign")}
+              <img class="pixar-scene-img" src="data:image/png;base64,${b64_scene}" alt="تجهيز البطاقات" />
             </div>
             <div class="story-box-3d">
               <h3>كم بطاقة توعية جهزت الطالبات؟</h3>
@@ -1188,7 +1048,7 @@
                 📅 <strong>يوم الاثنين:</strong> تم تجهيز <strong>١٤٨ بطاقة</strong> توعية.
               </div>
               <p>
-                أرادت فاطمة معرفة <strong>المجموع الكلي للبطاقات</strong> لتوزيعها على جميع فصول المدرسة!
+                أردنا معرفة <strong>المجموع الكلي للبطاقات</strong> لنوزعها على جميع فصول المدرسة وننشر المحبة!
               </p>
             </div>
           </div>
@@ -1197,14 +1057,14 @@
       {
         pill: "🧮 المشهد ٣: الحل الرياضي بالجمع وإعادة التجميع",
         subtitle: "المشهد ٣: حساب مجموع بطاقات التوعية (الجمع بإعادة التجميع)",
-        bubble: "أهلاً بكنَّ صديقاتي طالبات الصف الرابع! أنا فاطمة، سأروي لكنَّ اليوم قصة حملة معاً ضد التنمر ونشر اللطف في مدرستنا، وكيف حسبنا مجموع بطاقات التوعية بالجمع!",
-        audioText: "المشهد الثالث: حساب مجموع بطاقات التوعية بالجمع وإعادة التجميع. في الآحاد خمسة زائد ثمانية يساوي ثلاثة عشر، نكتب ثلاثة في الآحاد ونرفع واحد للعشرات. في العشرات واحد زائد اثنين زائد أربعة يساوي سبعة. وفي المئات واحد زائد واحد يساوي اثنين. المجموع الكلي مئتان وثلاث وسبعون بطاقة توعية.",
+        bubble: "تعالي نجمع معاً: ١٢٥ + ١٤٨. نجمع الآحاد أولاً: ٥ + ٨ = ١٣، نضع ٣ ونعيد تجميع ١ فوق العشرات! ثم العشرات: ١ + ٢ + ٤ = ٧. ثم المئات: ١ + ١ = ٢. المجموع هو ٢٧٣ بطاقة!",
+        audioText: "تعالي نحسبها معاً بكل متعة! نجمع مئة وخمسة وعشرين زائد مئة وثمانية وأربعين. نبدأ بالآحاد: خمسة زائد ثمانية يساوي ثلاثة عشر، نكتب ثلاثة في الآحاد ونرفع واحداً فوق العشرات! ثم نجمع العشرات: واحد زائد اثنين زائد أربعة يساوي سبعة عشرات. ثم المئات: واحد زائد واحد يساوي اثنين مئات. الناتج النهائي هو مئتان وثلاث وسبعون بطاقة لطف وتوعية!",
         render: () => `
           <div class="scene-header-pill">🧮 المشهد ٣: الحل الرياضي بالجمع وإعادة التجميع</div>
           <div class="scene-subtitle">المشهد ٣: حساب مجموع بطاقات التوعية (الجمع بإعادة التجميع)</div>
           <div class="scene-content-grid">
             <div class="pixar-scene-frame">
-              ${getSchoolyard3DSVG("math")}
+              <img class="pixar-scene-img" src="data:image/png;base64,${b64_scene}" alt="الحل الرياضي" />
             </div>
 
             <div class="math-card-box">
@@ -1283,22 +1143,22 @@
       {
         pill: "🌟 المشهد ٤: توزيع البطاقات ونشر البهجة",
         subtitle: "٢٧٣ بطاقة لطف تملأ مدرستنا بالابتسامة والتعاون",
-        bubble: "وزعنا ٢٧٣ بطاقة توعية على صديقاتنا في المدرسة، فعمّت السعادة والاحترام واختفى التنمر تماماً!",
-        audioText: "وزعنا مئتين وثلاثاً وسبعين بطاقة توعية على صديقاتنا في المدرسة، فعمت السعادة والاحترام واختفى التنمر تماماً.",
+        bubble: "وزعنا ٢٧٣ بطاقة توعية على جميع صديقاتنا في المدرسة، فعمَّت الابتسامة والألفة، وأصبحت مدرستنا خالية تماماً من التنمر!",
+        audioText: "وزعنا مئتين وثلاثاً وسبعين بطاقة توعية على جميع صديقاتنا في المدرسة! فعمَّت الابتسامة والألفة، وامتلأت الساحة بالفرح، وأصبحت مدرستنا خالية تماماً من التنمر بفضل وعينا ولطفنا!",
         render: () => `
           <div class="scene-header-pill">🌟 المشهد ٤: توزيع البطاقات ونشر البهجة</div>
           <div class="scene-subtitle">٢٧٣ بطاقة لطف تملأ مدرستنا بالابتسامة والتعاون</div>
           <div class="scene-two-col">
             <div class="pixar-scene-frame">
-              ${getSchoolyard3DSVG("campaign")}
+              <img class="pixar-scene-img" src="data:image/png;base64,${b64_scene}" alt="توزيع البطاقات" />
             </div>
             <div class="story-box-3d">
               <h3>أثر اللطف في مدرستنا</h3>
               <p>
-                بفضل التخطيط المنظم والجمع الدقيق، استطاعت فاطمة وزميلاتها توزيع <strong>٢٧٣ بطاقة توعية</strong> على الطالبات. تحولت ساحة المدرسة إلى مساحة مليئة بالحب والدعم المتبادل، وأصبحت كل طالبة تشعر بالفخر والأمان.
+                بفضل التخطيط والجمع الدقيق، وزعنا <strong>٢٧٣ بطاقة توعية</strong> على الطالبات في الساحة والفصول. تحول فناء المدرسة إلى واحة من الألفة والدعم المتبادل، وتعاهدت جميع الطالبات على مساعدة كل صديقة ونشر الاحترام.
               </p>
               <div class="kindness-tip">
-                🤝 معاً نبني بيئة مدرسية خالية من التنمر يسودها الاحترام والتعاون!
+                🤝 معاً نبني بيئة مدرسية رائعة عنوانها اللطف، الاحترام، والتعاون!
               </div>
             </div>
           </div>
@@ -1307,13 +1167,13 @@
       {
         pill: "🏅 المشهد ٥: شهادة الإنجاز وسفيرة اللطف",
         subtitle: "اكتبي اسمكِ واطبعي شهادة التقدير الذهبية",
-        bubble: "مبارك لكِ يا بطلة! لقد أتممتِ قصة معاً ضد التنمر وحل مسألة الجمع بنجاح. اكتبي اسمكِ الآن واطبعي شهادتكِ.",
-        audioText: "مبارك لك يا بطلة. لقد أتممت قصة معاً ضد التنمر وحل مسألة الجمع بنجاح. اكتبي اسمك الآن واطبعي شهادتك.",
+        bubble: "مبارك لكِ يا بطلة! لقد أتممتِ القصة وحل المسألة بنجاح! اكتبي اسمكِ الجميل الآن لتظهر شهادتكِ الذهبية واطبعيها لتفخري بإنجازكِ!",
+        audioText: "مبارك لكِ يا بطلة الصف الرابع المبدعة! لقد أتممتِ معنا قصة معاً ضد التنمر وأتقنتِ مهارة الجمع بإعادة التجميع بنجاح باهر! اكتبي اسمكِ الجميل الآن لتظهر شهادتكِ الذهبية واطبعيها بكل فخر!",
         render: () => `
           <div class="scene-header-pill">🏅 المشهد ٥: شهادة الإنجاز وسفيرة اللطف</div>
           <div class="cert-3d-card">
-            <div style="font-weight:800; color:var(--crimson); font-size:0.95rem;">🇧🇭 مملكة البحرين • وزارة التربية والتعليم • الصف الرابع الابتدائي 🇧🇭</div>
-            <h2 style="font-size:1.65rem; font-weight:900; color:#6b460a; margin:6px 0;">شهادة شكر وتقدير</h2>
+            <div style="font-weight:800; color:var(--crimson); font-size:0.92rem;">🇧🇭 مملكة البحرين • وزارة التربية والتعليم • الصف الرابع الابتدائي 🇧🇭</div>
+            <h2 style="font-size:1.6rem; font-weight:900; color:#6b460a; margin:6px 0;">شهادة شكر وتقدير</h2>
             <p style="font-weight:700; color:var(--ink-muted);">تُمنح هذه الشهادة للطالبة المتميزة:</p>
             <div id="certNameText" style="font-size:1.55rem; font-weight:900; color:var(--crimson); border-bottom:2px solid var(--gold); display:inline-block; padding:2px 24px; margin:6px 0;">
               ${studentName}
@@ -1322,7 +1182,7 @@
               <input type="text" placeholder="اكتبي اسمكِ هنا..." oninput="updateStudentName(this.value)" />
               <button class="padlet-copy-btn" onclick="window.print()">🖨️ طباعة / حفظ الشهادة</button>
             </div>
-            <p style="font-weight:700; font-size:0.98rem; max-width:640px; margin:8px auto 0; line-height:1.7;">
+            <p style="font-weight:700; font-size:0.96rem; max-width:640px; margin:8px auto 0; line-height:1.7;">
               تقديراً لمشاركتها الفاعلة في مبادرة <strong>«معاً ضد التنمر»</strong>، وإتقانها مهارة الجمع بإعادة التجميع (<strong>١٢٥ + ١٤٨ = ٢٧٣</strong>)، والتزامها بنشر اللطف والاحترام في المدرسة.
             </p>
           </div>
@@ -1373,12 +1233,14 @@
       const next = currentScene + delta;
       if (next >= 0 && next < scenes.length) {
         currentScene = next;
+        playChime(currentScene === 4 ? "success" : "normal");
         renderScene();
       }
     }
 
     function goToScene(index) {
       currentScene = index;
+      playChime(currentScene === 4 ? "success" : "normal");
       renderScene();
     }
 
@@ -1386,6 +1248,30 @@
       studentName = val.trim() || "بطلة الصف الرابع الابتدائي";
       const el = document.getElementById("certNameText");
       if (el) el.textContent = studentName;
+    }
+
+    /* SOUND & SPEECH SYNTHESIS */
+    function getBestArabicVoice() {
+      if (!("speechSynthesis" in window)) return null;
+      const voices = window.speechSynthesis.getVoices();
+      
+      // Preferred Natural/Neural Female Arabic Voices (Apple, Google, MS)
+      const femaleKeywords = ["Laila", "Mariam", "Sana", "Hoda", "Mona", "Zariyah", "Amira", "female", "natural", "neural", "siri"];
+      let chosen = null;
+
+      // 1. Look for ar-SA female natural voices
+      for (let k of femaleKeywords) {
+        chosen = voices.find(v => v.lang.startsWith("ar-SA") && v.name.toLowerCase().includes(k.toLowerCase()));
+        if (chosen) return chosen;
+      }
+      // 2. Any Arabic female voice
+      for (let k of femaleKeywords) {
+        chosen = voices.find(v => v.lang.startsWith("ar") && v.name.toLowerCase().includes(k.toLowerCase()));
+        if (chosen) return chosen;
+      }
+      // 3. Fallback to any Arabic voice
+      chosen = voices.find(v => v.lang.startsWith("ar"));
+      return chosen;
     }
 
     function toggleAudio() {
@@ -1411,9 +1297,19 @@
     function playText(text) {
       if (!("speechSynthesis" in window)) return;
       window.speechSynthesis.cancel();
+      
+      playChime("normal");
+
       const utter = new SpeechSynthesisUtterance(text);
       utter.lang = "ar-SA";
       utter.rate = speechRate;
+      utter.pitch = 1.05; // slightly higher pitch for natural child voice
+
+      const bestVoice = getBestArabicVoice();
+      if (bestVoice) {
+        utter.voice = bestVoice;
+      }
+
       utter.onend = () => stopAudio();
       utter.onerror = () => stopAudio();
 
@@ -1432,14 +1328,15 @@
       document.getElementById("avatarBox").classList.remove("talking");
     }
 
+    /* VIDEO MODAL */
     let currentVideoIdx = 0;
     function openVideoModal(idx) {
       currentVideoIdx = idx;
       const v = videos[idx];
       document.getElementById("modalTitle").textContent = v.title;
       document.getElementById("modalDesc").textContent = v.desc;
-      document.getElementById("modalStage").innerHTML = getSchoolyard3DSVG(idx === 1 ? "math" : "campaign");
       document.getElementById("videoModal").classList.add("open");
+      playChime("normal");
     }
 
     function speakModalText() {
@@ -1467,9 +1364,17 @@
       navigator.clipboard.writeText(summaryText).then(() => {
         const btn = document.getElementById("padletBtn");
         const old = btn.textContent;
-        btn.textContent = "✅ تم نسخ الملخص والرابط للبادلت!";
+        btn.textContent = "✅ تم نسخ ملخص الحل والرابط للبادلت!";
+        playChime("success");
         setTimeout(() => { btn.textContent = old; }, 2500);
       });
+    }
+
+    // Load voices on init
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.onvoiceschanged = () => {
+        getBestArabicVoice();
+      };
     }
 
     renderScene();
