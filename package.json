@@ -1,0 +1,15 @@
+{
+  "name": "bahrain-fatima-anti-bullying-platform",
+  "version": "1.0.0",
+  "description": "منصة قصة مناهضة التنمر التعليمية للطالبة فاطمة - مشروع التمكين الرقمي في الرياضيات - مملكة البحرين",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
