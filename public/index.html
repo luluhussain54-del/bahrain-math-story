@@ -31,7 +31,7 @@
       flex-direction: column;
     }
 
-    /* ================= TOP GREEN HEADER (3ASAFEER STYLE) ================= */
+    /* TOP GREEN HEADER */
     .top-green-bar {
       background: var(--green-main);
       color: #fff;
@@ -43,9 +43,8 @@
     }
 
     .brand-logo {
-      font-size: 1.55rem;
+      font-size: 1.5rem;
       font-weight: 900;
-      letter-spacing: -0.5px;
       display: flex;
       align-items: center;
       gap: 8px;
@@ -71,27 +70,26 @@
       cursor: pointer;
     }
 
-    /* ================= MAIN CONTAINER ================= */
+    /* MAIN CONTAINER */
     .main-wrapper {
       max-width: 760px;
       width: 100%;
       margin: 0 auto;
-      padding: 18px 14px 30px;
+      padding: 16px 14px 28px;
       flex: 1;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
     }
 
     .section-heading {
-      font-size: 1.35rem;
+      font-size: 1.25rem;
       font-weight: 900;
       color: var(--ink);
       text-align: center;
     }
 
-    /* 3 Mode Pills: اقرأ | ارسم | العب */
     .mode-tabs {
       display: flex;
       justify-content: center;
@@ -104,16 +102,15 @@
       background: #ffffff;
       border: 1.5px solid #cccccc;
       border-radius: 50px;
-      padding: 8px 24px;
+      padding: 8px 22px;
       font-family: 'Cairo', sans-serif;
-      font-size: 0.98rem;
+      font-size: 0.95rem;
       font-weight: 800;
       color: var(--ink);
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      transition: all 0.2s;
     }
 
     .mode-pill.active {
@@ -122,24 +119,21 @@
       border-color: var(--dark-pill);
     }
 
-    /* Meta Info Line */
     .meta-line {
       width: 100%;
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 6px;
       font-size: 0.85rem;
       font-weight: 800;
       color: var(--muted);
       padding: 0 4px;
     }
 
-    .meta-line span strong {
-      color: var(--green-dark);
-    }
+    .meta-line span strong { color: var(--green-dark); }
 
-    /* ================= GREEN READER TOOLBAR (EXACT MATCH) ================= */
+    /* GREEN READER TOOLBAR */
     .reader-toolbar {
       width: 100%;
       display: flex;
@@ -168,17 +162,9 @@
       align-items: center;
       justify-content: center;
       box-shadow: 0 2px 5px rgba(118, 173, 42, 0.3);
-      transition: background 0.2s;
     }
 
-    .sq-green-btn:hover:not(:disabled) {
-      background: var(--green-dark);
-    }
-
-    .sq-green-btn:disabled {
-      opacity: 0.4;
-      cursor: not-allowed;
-    }
+    .sq-green-btn:disabled { opacity: 0.4; cursor: not-allowed; }
 
     .slider-area {
       flex: 1;
@@ -194,7 +180,6 @@
       background: #dce8cb;
       border-radius: 10px;
       overflow: hidden;
-      position: relative;
     }
 
     .green-progress-fill {
@@ -211,7 +196,7 @@
       white-space: nowrap;
     }
 
-    /* ================= WHITE STORYBOOK CARD ================= */
+    /* STORYBOOK CARD */
     .book-card {
       width: 100%;
       background: #ffffff;
@@ -219,18 +204,13 @@
       border: 1.5px solid var(--border);
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
       padding: 16px 18px 24px;
-      position: relative;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 14px;
-      transition: transform 0.25s ease;
     }
 
-    .book-card.zoomed {
-      max-width: 960px;
-      padding: 24px;
-    }
+    .book-card.zoomed { max-width: 960px; padding: 24px; }
 
     .page-badge-pill {
       align-self: flex-end;
@@ -246,8 +226,8 @@
 
     .story-illustration {
       width: 100%;
-      max-width: 440px;
-      height: 310px;
+      max-width: 460px;
+      height: 320px;
       border-radius: 14px;
       overflow: hidden;
       display: flex;
@@ -263,11 +243,11 @@
     }
 
     .story-caption-text {
-      font-size: 1.55rem;
+      font-size: 1.45rem;
       font-weight: 800;
       color: var(--ink);
       text-align: center;
-      line-height: 1.7;
+      line-height: 1.75;
       padding: 4px 12px;
       border-radius: 12px;
     }
@@ -277,10 +257,16 @@
       color: #2c4a07;
     }
 
-    /* Math & Certificate inside Book Pages */
+    .ltr-num {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    /* MATH & CERTIFICATE */
     .math-mini-card {
       width: 100%;
-      max-width: 440px;
+      max-width: 460px;
       background: #f9fcf5;
       border: 2px solid var(--green-main);
       border-radius: 14px;
@@ -291,31 +277,31 @@
     .pv-table {
       width: 100%;
       border-collapse: collapse;
-      margin: 8px 0;
-      font-size: 1rem;
+      margin: 10px 0;
+      font-size: 1.05rem;
+      direction: ltr;
     }
 
     .pv-table th {
       background: var(--green-main);
       color: #fff;
-      padding: 6px;
+      padding: 7px;
     }
 
     .pv-table td {
       border: 1px solid #d5e3c1;
-      padding: 6px;
+      padding: 7px;
       font-weight: 800;
       background: #fff;
     }
 
-    /* ================= SHARE & RECORD ROW ================= */
+    /* SHARE & RECORD */
     .share-row {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
       flex-wrap: wrap;
-      margin-top: 4px;
     }
 
     .social-circle {
@@ -329,7 +315,6 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 3px 8px rgba(0,0,0,0.12);
     }
 
     .rec-pill-btn {
@@ -353,7 +338,7 @@
       color: #fff;
     }
 
-    /* ================= DRAW & PLAY TABS ================= */
+    /* DRAW & PLAY */
     .activity-box {
       width: 100%;
       background: #fff;
@@ -394,12 +379,6 @@
       cursor: pointer;
     }
 
-    .quiz-btn:hover {
-      background: var(--green-main);
-      color: #fff;
-    }
-
-    /* ================= BOTTOM GREEN BAR ================= */
     .bottom-green-bar {
       background: var(--green-main);
       padding: 12px 16px;
@@ -410,11 +389,11 @@
     }
 
     .bottom-pill {
-      padding: 8px 24px;
+      padding: 8px 22px;
       border-radius: 50px;
       border: none;
       font-family: 'Cairo', sans-serif;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 800;
       color: #fff;
       cursor: pointer;
@@ -428,7 +407,6 @@
 </head>
 <body>
 
-  <!-- TOP GREEN BAR -->
   <header class="top-green-bar">
     <div class="top-icons">
       <button class="circle-icon-btn" onclick="switchMode('read')" title="الرئيسية">☰</button>
@@ -437,31 +415,27 @@
     <div class="brand-logo">مَعاً ضِدَّ التَّنَمُّرِ</div>
   </header>
 
-  <!-- MAIN CONTENT -->
-  <main class="main-wrapper" id="mainWrapper">
+  <main class="main-wrapper">
     <h1 class="section-heading">موارد تعليميّة تفاعليّة • الصف الرابع الابتدائي</h1>
 
-    <!-- 3 TABS: اقرأ | ارسم | العب -->
     <div class="mode-tabs">
       <button class="mode-pill active" id="tabRead" onclick="switchMode('read')">📖 اقرأ</button>
       <button class="mode-pill" id="tabDraw" onclick="switchMode('draw')">🎨 ارسم</button>
       <button class="mode-pill" id="tabPlay" onclick="switchMode('play')">🎮 العب</button>
     </div>
 
-    <!-- READ MODE -->
     <div id="readSection" style="width:100%; display:flex; flex-direction:column; gap:12px;">
       <div class="meta-line">
         <span>الصفوف: <strong>الصف الرابع الابتدائي</strong></span>
-        <span>الموضوعات: <strong>اللطف والجمع (١٢٥ + ١٤٨)</strong></span>
+        <span>الموضوعات: <strong>اللطف والجمع (<span class="ltr-num">١٢٥ + ١٤٨</span>)</strong></span>
       </div>
 
-      <!-- EXACT GREEN TOOLBAR -->
       <div class="reader-toolbar">
         <div class="tool-group">
-          <button class="sq-green-btn" onclick="toggleZoom()" title="تكبير/تصغير القارئ">⤢</button>
-          <button class="sq-green-btn" id="soundToggleBtn" onclick="toggleAudio()" title="استمع للقصة">🔊</button>
-          <button class="sq-green-btn" id="playPauseBtn" onclick="toggleAudio()" title="تشغيل / إيقاف">◀</button>
-          <button class="sq-green-btn" onclick="restartStory()" title="إعادة من البداية">↻</button>
+          <button class="sq-green-btn" onclick="toggleZoom()" title="تكبير/تصغير">⤢</button>
+          <button class="sq-green-btn" onclick="toggleAudio()" title="استمع">🔊</button>
+          <button class="sq-green-btn" id="playPauseBtn" onclick="toggleAudio()" title="تشغيل/إيقاف">◀</button>
+          <button class="sq-green-btn" onclick="restartStory()" title="إعادة">↻</button>
         </div>
 
         <div class="slider-area">
@@ -477,28 +451,24 @@
         </div>
       </div>
 
-      <!-- WHITE STORYBOOK PAGE CARD -->
       <div class="book-card" id="bookCard">
-        <div class="page-badge-pill" id="pageNumberPill">6 - 1</div>
+        <div class="page-badge-pill" id="pageNumberPill">1 - 6</div>
         <div id="pageBody" style="width:100%; display:flex; flex-direction:column; align-items:center; gap:12px;"></div>
       </div>
 
-      <!-- SHARE & VOICE RECORDING ROW -->
       <div class="share-row">
         <button class="rec-pill-btn" id="recVoiceBtn" onclick="toggleRecordVoice()">
           <span id="recIcon">🎙️</span>
           <span id="recLabel">سجّلي صوتكِ الطبيعي للصفحة</span>
         </button>
-        <button class="social-circle" style="background:#25d366;" onclick="shareWhatsApp()" title="مشاركة واتساب">💬</button>
+        <button class="social-circle" style="background:#25d366;" onclick="shareWhatsApp()" title="واتساب">💬</button>
         <button class="social-circle" style="background:#ef4444;" onclick="window.print()" title="طباعة">🖨️</button>
-        <button class="social-circle" style="background:#8b5cf6;" id="copyLinkBtn" onclick="copyPadletLink()" title="نسخ للبادلت">🔗</button>
+        <button class="social-circle" style="background:#8b5cf6;" onclick="copyPadletLink()" title="نسخ للبادلت">🔗</button>
       </div>
     </div>
 
-    <!-- DRAW MODE -->
     <div id="drawSection" class="activity-box" style="display:none;">
       <h2 style="color:var(--green-dark); font-size:1.3rem;">🎨 ارسمي بطاقة لطف لصديقتكِ</h2>
-      <p style="font-size:0.95rem; color:var(--muted); font-weight:700;">ارسمي قلباً أو ابتسامة لنشر المحبة في مدرستنا!</p>
       <div style="display:flex; gap:8px;">
         <button class="mode-pill" onclick="setPenColor('#e11d48')">❤️ أحمر</button>
         <button class="mode-pill" onclick="setPenColor('#76ad2a')">💚 أخضر</button>
@@ -508,23 +478,21 @@
       <canvas id="drawCanvas" width="460" height="260"></canvas>
     </div>
 
-    <!-- PLAY MODE -->
     <div id="playSection" class="activity-box" style="display:none;">
       <h2 style="color:var(--green-dark); font-size:1.35rem;">🎮 تحدي بطاقات فاطمة في الرياضيات</h2>
       <p style="font-size:1.1rem; font-weight:800; line-height:1.7;">
-        جهّزت فاطمة في يوم الأحد <strong>١٢٥ بطاقة</strong> توعية، وفي يوم الاثنين <strong>١٤٨ بطاقة</strong>.<br>
+        جهّزت فاطمة يوم الأحد <strong>١٢٥ بطاقة</strong> توعية، ويوم الاثنين <strong>١٤٨ بطاقة</strong>.<br>
         كم يبلغ مجموع البطاقات الكلي؟
       </p>
       <div class="quiz-options">
-        <button class="quiz-btn" onclick="checkAnswer(263, this)">٢٦٣ بطاقة</button>
-        <button class="quiz-btn" onclick="checkAnswer(273, this)">٢٧٣ بطاقة</button>
-        <button class="quiz-btn" onclick="checkAnswer(283, this)">٢٨٣ بطاقة</button>
+        <button class="quiz-btn" onclick="checkAnswer(263)">٢٦٣ بطاقة</button>
+        <button class="quiz-btn" onclick="checkAnswer(273)">٢٧٣ بطاقة</button>
+        <button class="quiz-btn" onclick="checkAnswer(283)">٢٨٣ بطاقة</button>
       </div>
       <div id="quizFeedback" style="font-size:1.1rem; font-weight:900; min-height:32px;"></div>
     </div>
   </main>
 
-  <!-- BOTTOM GREEN BAR -->
   <footer class="bottom-green-bar">
     <button class="bottom-pill" style="background:var(--purple-btn);" onclick="switchMode('read')">🏫 الصف الرابع الابتدائي</button>
     <button class="bottom-pill" style="background:#1e1e1e;" onclick="copyPadletLink()">📋 نسخ ملخص البادلت</button>
@@ -534,9 +502,13 @@
     let pageIdx = 0;
     let isPlaying = false;
     let studentName = "بطلة الصف الرابع الابتدائي";
-    const IMG_FATIMA = "fatima_cover.png";
 
-    // Custom human voice recordings per page
+    // الصور الأربع بأسماء ملفاتكِ المرفوعة
+    const PIC_1 = "IMG_5281.jpeg";
+    const PIC_2 = "IMG_5289.jpeg";
+    const PIC_3 = "IMG_5290.jpeg";
+    const PIC_4 = "IMG_5291.jpeg";
+
     const voiceClips = {};
     let recorder = null;
     let audioChunks = [];
@@ -545,41 +517,43 @@
 
     const bookPages = [
       {
-        badge: "6 - 1",
+        badge: "1 - 6",
         text: "كِتَابُ: مَعاً ضِدَّ التَّنَمُّرِ — قِصَّةُ الطَّالِبَةِ فَاطِمَة.",
         render: () => `
           <div class="story-illustration">
-            <img src="${IMG_FATIMA}" alt="فاطمة معاً ضد التنمر" />
+            <img src="${PIC_1}" alt="فاطمة في ساحة المدرسة" />
           </div>
           <div class="story-caption-text" id="captionText">كِتَابُ: مَعاً ضِدَّ التَّنَمُّرِ</div>
         `
       },
       {
-        badge: "6 - 2",
-        text: "فِي مَدْرَسَتِنَا الْجَمِيلَةِ، أَطْلَقَتْ فَاطِمَةُ وَصَدِيقَاتُهَا حَمْلَةَ مَعاً ضِدَّ التَّنَمُّرِ.",
+        badge: "2 - 6",
+        text: "تَعَاوَنَتْ فَاطِمَةُ وَصَدِيقَاتُهَا فِي رَسْمِ وَتَجْهِيزِ بِطَاقَاتِ اللُّطْفِ وَالصَّدَاقَةِ.",
         render: () => `
           <div class="story-illustration">
-            <img src="${IMG_FATIMA}" alt="حملة معاً ضد التنمر" />
-          </div>
-          <div class="story-caption-text" id="captionText">فِي مَدْرَسَتِنَا، أَطْلَقَتْ فَاطِمَةُ حَمْلَةَ «مَعاً ضِدَّ التَّنَمُّرِ».</div>
-        `
-      },
-      {
-        badge: "6 - 3",
-        text: "جَهَّزَتِ الطَّالِبَاتُ يَوْمَ الْأَحَدِ ١٢٥ بِطَاقَةَ لُطْفٍ، وَيَوْمَ الِاثْنَيْنِ ١٤٨ بِطَاقَةً.",
-        render: () => `
-          <div class="story-illustration">
-            <img src="${IMG_FATIMA}" alt="بطاقات اللطف" />
+            <img src="${PIC_2}" alt="تجهيز بطاقات اللطف" />
           </div>
           <div class="story-caption-text" id="captionText">جَهَّزْنَا يَوْمَ الْأَحَدِ <strong>١٢٥</strong> بِطَاقَةً، وَيَوْمَ الِاثْنَيْنِ <strong>١٤٨</strong> بِطَاقَةً.</div>
         `
       },
       {
-        badge: "6 - 4",
-        text: "نَجْمَعُ الْبِطَاقَاتِ بِإِعَادَةِ التَّجْمِيعِ: ١٢٥ زَائِد ١٤٨ يُسَاوِي ٢٧٣ بِطَاقَةَ تَوْعِيَةٍ.",
+        badge: "3 - 6",
+        text: "فِي الصَّفِّ الدِّرَاسِيِّ، تَسَاءَلَتْ فَاطِمَةُ: كَمْ يَبْلُغُ مَجْمُوعُ بِطَاقَاتِ التَّوْعِيَةِ فِي الْيَوْمَيْنِ؟",
+        render: () => `
+          <div class="story-illustration">
+            <img src="${PIC_3}" alt="فاطمة تعد البطاقات في الصف" />
+          </div>
+          <div class="story-caption-text" id="captionText">كَمْ يَبْلُغُ مَجْمُوعُ الْبِطَاقَاتِ الَّتِي جَهَّزْنَاهَا فِي الْيَوْمَيْنِ؟</div>
+        `
+      },
+      {
+        badge: "4 - 6",
+        text: "نَجْمَعُ الْبِطَاقَاتِ بِإِعَادَةِ التَّجْمِيعِ: مِئَةٌ وَخَمْسَةٌ وَعِشْرُونَ زَائِد مِئَةٌ وَثَمَانِيَةٌ وَأَرْبَعُونَ يُسَاوِي مِئَتَيْنِ وَثَلَاثاً وَسَبْعِينَ بِطَاقَةً.",
         render: () => `
           <div class="math-mini-card">
-            <div style="font-size:1.3rem; font-weight:900; color:var(--green-dark);">١٢٥ + ١٤٨ = ٢٧٣ بِطَاقَةً</div>
+            <div class="ltr-num" style="font-size:1.35rem; font-weight:900; color:var(--green-dark);">
+              ١٢٥ + ١٤٨ = ٢٧٣ بِطَاقَةً
+            </div>
             <table class="pv-table">
               <thead>
                 <tr><th>المئات</th><th>العشرات</th><th>الآحاد</th><th>اليوم</th></tr>
@@ -590,19 +564,21 @@
                 <tr style="background:#e9f5d8; color:#2c4a07;"><td>٢</td><td>٧</td><td>٣</td><td>المجموع</td></tr>
               </tbody>
             </table>
-            <div style="font-size:0.88rem; font-weight:800; color:#555;">٥ + ٨ = ١٣ (نكتب ٣ ونرفع ١ للعشرات)</div>
+            <div style="font-size:0.88rem; font-weight:800; color:#555;">
+              <span class="ltr-num">٥ + ٨ = ١٣</span> (نكتب ٣ في الآحاد ونرفع ١ للعشرات)
+            </div>
           </div>
           <div class="story-caption-text" id="captionText">الْمَجْمُوعُ الْكُلِّيُّ هُوَ <strong>٢٧٣</strong> بِطَاقَةَ لُطْفٍ!</div>
         `
       },
       {
-        badge: "6 - 5",
-        text: "وَزَّعَتْ فَاطِمَةُ ٢٧٣ بِطَاقَةً عَلَى صَدِيقَاتِهَا، فَعَمَّتِ السَّعَادَةُ وَالِاحْتِرَامُ فِي الْمَدْرَسَةِ.",
+        badge: "5 - 6",
+        text: "وَزَّعَتْ فَاطِمَةُ ٢٧٣ بِطَاقَةً عَلَى صَدِيقَاتِهَا فِي سَاحَةِ الْمَدْرَسَةِ، فَعَمَّتِ السَّعَادَةُ وَالِاحْتِرَامُ.",
         render: () => `
           <div class="story-illustration">
-            <img src="${IMG_FATIMA}" alt="نشر السعادة" />
+            <img src="${PIC_4}" alt="توزيع البطاقات في الساحة" />
           </div>
-          <div class="story-caption-text" id="captionText">عَمَّتِ الْمَحَبَّةُ وَالِاحْتِرَامُ فِي مَدْرَسَتِنَا الْجَمِيلَةِ!</div>
+          <div class="story-caption-text" id="captionText">وَزَّعَتْ فَاطِمَةُ <strong>٢٧٣</strong> بِطَاقَةً فَعَمَّتِ الْمَحَبَّةُ وَالِاحْتِرَامُ!</div>
         `
       },
       {
@@ -618,7 +594,7 @@
             <div class="print-hide" style="margin:8px 0;">
               <input type="text" placeholder="اكتبي اسمكِ هنا..." oninput="updateStudentName(this.value)" style="padding:6px 12px; border-radius:8px; border:1.5px solid #d49b38; font-family:'Cairo'; text-align:center;" />
             </div>
-            <p style="font-size:0.88rem; font-weight:700;">لإتمامها قراءة قصة «معاً ضد التنمر» وإتقان جمع ١٢٥ + ١٤٨ = ٢٧٣.</p>
+            <p style="font-size:0.88rem; font-weight:700;">لإتمامها قراءة قصة «معاً ضد التنمر» وإتقان جمع <span class="ltr-num">١٢٥ + ١٤٨ = ٢٧٣</span>.</p>
           </div>
           <div class="story-caption-text" id="captionText">مُبَارَكٌ لَكِ يَا سَفِيرَةَ اللُّطْفِ! 🌟</div>
         `
@@ -643,14 +619,8 @@
       }
     }
 
-    function restartStory() {
-      pageIdx = 0;
-      renderPage();
-    }
-
-    function toggleZoom() {
-      document.getElementById("bookCard").classList.toggle("zoomed");
-    }
+    function restartStory() { pageIdx = 0; renderPage(); }
+    function toggleZoom() { document.getElementById("bookCard").classList.toggle("zoomed"); }
 
     function updateStudentName(val) {
       studentName = val.trim() || "بطلة الصف الرابع الابتدائي";
@@ -663,19 +633,13 @@
       document.getElementById("readSection").style.display = mode === "read" ? "flex" : "none";
       document.getElementById("drawSection").style.display = mode === "draw" ? "flex" : "none";
       document.getElementById("playSection").style.display = mode === "play" ? "flex" : "none";
-
       document.getElementById("tabRead").classList.toggle("active", mode === "read");
       document.getElementById("tabDraw").classList.toggle("active", mode === "draw");
       document.getElementById("tabPlay").classList.toggle("active", mode === "play");
     }
 
-    /* AUDIO & NATURAL RECORDING */
     function toggleAudio() {
-      if (isPlaying) {
-        stopAudio();
-        return;
-      }
-
+      if (isPlaying) { stopAudio(); return; }
       const cap = document.getElementById("captionText");
       if (cap) cap.classList.add("speaking");
 
@@ -695,7 +659,6 @@
       utter.rate = 0.9;
       utter.onend = () => stopAudio();
       utter.onerror = () => stopAudio();
-
       isPlaying = true;
       document.getElementById("playPauseBtn").textContent = "❚❚";
       window.speechSynthesis.speak(utter);
@@ -739,7 +702,6 @@
       }
     }
 
-    /* DRAWING CANVAS */
     const canvas = document.getElementById("drawCanvas");
     const ctx = canvas.getContext("2d");
     let drawing = false;
@@ -764,8 +726,7 @@
     function setPenColor(c) { ctx.strokeStyle = c; }
     function clearCanvas() { ctx.clearRect(0, 0, canvas.width, canvas.height); }
 
-    /* QUIZ */
-    function checkAnswer(val, btn) {
+    function checkAnswer(val) {
       const fb = document.getElementById("quizFeedback");
       if (val === 273) {
         fb.style.color = "#5f911c";
@@ -776,7 +737,6 @@
       }
     }
 
-    /* SHARE */
     function copyPadletLink() {
       const txt = `🇧🇭 كتاب: معاً ضد التنمر - الصف الرابع الابتدائي\n🧮 الحل: ١٢٥ + ١٤٨ = ٢٧٣ بطاقة توعية\n🔗 ${window.location.href}`;
       navigator.clipboard.writeText(txt).then(() => {
